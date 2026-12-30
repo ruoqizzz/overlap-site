@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>交集 · Overlap — 情侣专属 3D 地球仪旅行交集</title>
+  <meta name="description" content="不是合集，是交集。用 3D 地球仪点亮你们一起飞过的城市、同行航班与双人相册记忆。100% 端侧隐私与苹果 iCloud 私密同步。" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #111418;
+      --muted: #647081;
+      --border: rgba(0, 0, 0, 0.08);
+      --cyan: #0a66d6;
+      --coral: #e5484d;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #070b14;
+        --card: #101726;
+        --text: #f4f6fa;
+        --muted: #8e99ad;
+        --border: rgba(255, 255, 255, 0.12);
+        --cyan: #5ac8fa;
+        --coral: #ff6e6c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 56px 22px 84px; }
+    .hero { text-align: center; margin-bottom: 42px; }
+    .rings {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 68px;
+      height: 44px;
+      position: relative;
+      margin-bottom: 18px;
+    }
+    .rings span {
+      position: absolute;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 2.4px solid var(--cyan);
+    }
+    .rings span:first-child { transform: translateX(-9px); }
+    .rings span:last-child { border-color: var(--coral); transform: translateX(9px); }
+    h1 {
+      font-family: "New York", "Songti SC", Georgia, serif;
+      font-size: 36px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+    }
+    .tagline { color: var(--muted); font-size: 16.5px; margin: 0 auto; max-width: 540px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 0.75px solid var(--border);
+      border-radius: 22px;
+      padding: 22px 24px;
+    }
+    .card h2 { font-size: 16.5px; margin: 0 0 8px; }
+    .card p { color: var(--muted); font-size: 14px; margin: 0; }
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+      flex-wrap: wrap;
+      margin-top: 34px;
+      font-size: 14px;
+    }
+    .links a { color: var(--cyan); text-decoration: none; font-weight: 500; }
+    footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="rings" aria-hidden="true"><span></span><span></span></div>
+      <h1>交集 · Overlap</h1>
+      <p class="tagline">不是合集，是交集。<br />Intersection, not union — a private 3D travel globe for couples.</p>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h2>3D 地球与大圆航线</h2>
+        <p>在 iPhone 与 iPad 上自由旋转原生 3D 地球，一键切换「我的」「都去过」「一起」，直观看见每一段同机同行与双向奔赴。</p>
+      </section>
+      <section class="card">
+        <h2>日历航班智能去重</h2>
+        <p>在设备本地读取你勾选的 Apple 日历航班与行程，自动四层去重；相册照片只用来呈现城市画廊，绝不误造足迹。</p>
+      </section>
+      <section class="card">
+        <h2>iCloud 一键双向同步</h2>
+        <p>只需一方发起一次邀请，双方通过苹果私密 iCloud 空间自动双向更新，各自独立写入互不覆盖，零第三方服务器。</p>
+      </section>
+    </div>
+
+    <div class="grid">
+      <section class="card">
+        <h2>3D Globe & Great-Circle Arcs</h2>
+        <p>Switch seamlessly between Mine, Shared, and Together on a fluid 3D Earth to see shared flights, converging routes, and city galleries.</p>
+      </section>
+      <section class="card">
+        <h2>On-Device Calendar & Photos</h2>
+        <p>Pick exactly which Apple Calendars to scan on-device with automatic deduplication. Full-resolution photos always remain on your iPhone.</p>
+      </section>
+      <section class="card">
+        <h2>Private iCloud Couple Sync</h2>
+        <p>One invitation connects both phones bidirectionally via Apple CloudKit with disjoint personal slots and zero third-party tracking.</p>
+      </section>
+    </div>
+
+    <nav class="links">
+      <a href="privacy.html">隐私政策 · Privacy Policy</a>
+      <a href="support.html">技术支持 · Support</a>
+      <a href="mailto:ruoqi.zhang.666@gmail.com">联系开发者 · Contact</a>
+    </nav>
+
+    <footer>© 2026 Overlap（交集）· Designed for iPhone &amp; iPad</footer>
+  </div>
+</body>
+</html>
